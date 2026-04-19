@@ -1,0 +1,100 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adopt a Pet</title>
+	<link rel ="stylesheet" href="../styles/home.css"/>
+	<link rel ="stylesheet" href="../styles/menu.css"/>
+	<link rel ="stylesheet" href="../styles/pages.css"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+</head>
+<!--
+Name: Yoselyn Bodes
+Date: 04/19/2026
+Description: HTML for the browse category pages. The category of pets are displayed for user interaction. It links to the different pages for pets.
+-->
+<body>
+	<header> 
+		<img src="../images/brandlogo.png" alt="picture of dog and cat in heart" height="100">
+		<h1> Find Your Perfect Companion! </h1>
+		
+	</header>
+   <nav class="navbar">
+    <input type="checkbox" id="menutoggle">
+    <label for="menutoggle" class="menubutton">☰</label>
+    <ul class="menu"> 
+        <li><a href="../index.html">Home</a></li>
+
+        <li class="has-submenu">
+
+            <input type="checkbox" id="submenu-toggle">
+            <a href="../browse_pets/browse.html"  class="current">Meet Pets</a>
+            <label for="submenu-toggle" class="arrow"></label>
+
+            <ul class="submenu">
+                <li><a href="./our_pets/dogs.html">Dogs</a></li>
+                <li><a href="./our_pets/cats.html">Cats</a></li>
+                <li><a href="./our_pets/birds.html">Birds</a></li>
+                <li><a href="./our_pets/reptiles.html">Reptiles</a></li>
+            </ul>
+        </li>		
+
+        <li><a href="../how_it_works/hiw.html">How it Works</a></li>
+        <li><a href="../about_us/aboutus.html">About Us</a></li>
+        <li><a href="../contact_us/contactus.html">Contact Us</a></li>
+    </ul>
+</nav>
+	
+	<h1 class ="title">ARE YOU READY TO MEET YOUR FUTURE COMPANION!</h1>
+	<div class="browse-layout">
+	
+	<p class="intro"> Browse all our available pets and find your perfect match. Every one of them is waiting for a loving forever home.
+
+	</p>
+
+	<div class="category-pets">
+		<a href="./our_pets/dogs.html" class="emphasize">
+			<img src="../images/multidogs.jpg" alt="Dogs">
+			<h2>Dogs</h2>
+		<p>Loyal and Playful Companions</p>
+		</a>
+		<a href="./our_pets/cats.html" class="emphasize">
+			<img src="../images/multicats.jpg" alt="Cats">
+			<h2>Cats</h2>
+		<p> Independent and Gentle Companions</p>
+		</a>
+		<a href="./our_pets/birds.html" class="emphasize">
+			<img src="../images/multibirds.jpg" alt="Birds">
+			<h2>Birds</h2>
+		<p> Social and Vocal Companions</p>
+		</a>
+		<a href="./our_pets/reptiles.html" class="emphasize">
+			<img src="../images/multireps.jpg" alt="Reptiles">
+			<h2>Reptiles</h2>
+		<p> Unique and Calm Companions</p>
+		</a>
+		
+	</div>
+
+
+	</div>
+	<section class="pet-care">
+    <h2>Basic Pet Care Tips</h2>
+    <ul>
+        <li>Provide fresh food and clean water daily</li>
+        <li>Schedule regular vet check-ups</li>
+        <li>Give your pet enough exercise and playtime</li>
+        <li>Keep their living area clean and safe</li>
+        <li>Show love, attention, and proper training</li>
+    </ul>
+   </section>
+
+
+	
+    </body>
+	<footer>
+		 <p>PetComHome &copy; 2026</p>
+        <p>Questions? <a href="mailto:hello@petcomhome.org">hello@petcomhome.org</a></p>
+	</footer>
+</html>

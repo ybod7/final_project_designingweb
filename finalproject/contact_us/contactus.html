@@ -1,0 +1,178 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+	<link rel ="stylesheet" href="../styles/home.css"/>
+	<link rel ="stylesheet" href="../styles/menu.css"/>
+	<link rel ="stylesheet" href="../styles/pages.css"/>
+	<link rel ="stylesheet" href="../styles/pages.css"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+</head>
+<!--
+Name: Yoselyn Bodes
+Date: 04/19/2026
+The category of pets are displayed for user interaction. It links to the different pages for pets. It includes a form with usuable buttons that allow users to set up an appointment
+The page also includes information such as location and office hours.
+-->
+<body>
+    <header> 
+        <img src="../images/brandlogo.png" alt="picture of dog and cat in heart" height="100">
+        <h1>Find Your Perfect Companion!</h1>
+    </header>
+
+    <nav class="navbar">
+        <input type="checkbox" id="menutoggle">
+        <label for="menutoggle" class="menubutton">☰</label>
+        <ul class="menu"> 
+            <li><a href="../index.html">Home</a></li>
+
+            <li class="has-submenu">
+                <input type="checkbox" id="submenu-toggle">
+                <a href="../browse_pets/browse.html">Meet Pets</a>
+                <label for="submenu-toggle" class="arrow"></label>
+
+                <ul class="submenu">
+                    <li><a href="../browse_pets/our_pets/dogs.html">Dogs</a></li>
+                    <li><a href="../browse_pets/our_pets/cats.html">Cats</a></li>
+                    <li><a href="../browse_pets/our_pets/birds.html">Birds</a></li>
+                    <li><a href="../browse_pets/our_pets/reptiles.html">Reptiles</a></li>
+                </ul>
+            </li>
+
+            <li><a href="../how_it_works/hiw.html">How it Works</a></li>
+            <li><a href="../about_us/aboutus.html">About Us</a></li>
+            <li><a href="../contact_us/contactus.html" class="current">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h1 class="title">Contact Us</h1>
+
+        <div class="contact-layout"> 
+
+            <div class="contact-form">
+                <h2 class="title">Book an Appointment</h2>
+                <p>Fill out the form below to schedule a meet and greet. We'll confirm your appointment within 24 hours.</p>
+
+                <form id="form-wrap" action="#" method="post">
+                    <fieldset>
+                        <legend>Your Information</legend>
+
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" name="firstName" placeholder="First Name" required>
+
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" name="lastName" placeholder="Last Name" required>
+
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" placeholder="Email Address" required>
+
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="(305) 000-0000">
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Appointment Details</legend>
+
+                        <label for="petName">Name of Pet You'd Like to Meet *</label>
+                        <input type="text" id="petName" name="petName" placeholder="e.g. Jason, Brian, Pinkie..." required>
+
+                        <small>Enter the name of the pet from our Meet Pets page</small>
+
+                        <label for="petType">Pet Type *</label>
+                        <select id="petType" name="petType" required>
+                            <option value="" disabled selected>Select type</option>
+                            <option value="dog">Dog</option>
+                            <option value="cat">Cat</option>
+                            <option value="bird">Bird</option>
+                            <option value="reptile">Reptile</option>
+                        </select>
+
+                        <label for="apptDate">Preferred Date *</label>
+                        <input type="date" id="apptDate" name="apptDate" required>
+
+                        <label for="apptTime">Preferred Time</label>
+                        <select id="apptTime" name="apptTime">
+                            <option value="" disabled selected>Select a time slot</option>
+                            <option>10:00 AM to 11:00 AM</option>
+                            <option>11:00 AM to 12:00 PM</option>
+                            <option>12:00 PM to 1:00 PM</option>
+                            <option>1:00 PM to 2:00 PM</option>
+                            <option>2:00 PM to 3:00 PM</option>
+                            <option>3:00 PM to 4:00 PM</option>
+                            <option>4:00 PM to 5:00 PM</option>
+                        </select>
+
+                        <label for="notes">Additional Notes</label>
+                        <textarea id="notes" name="notes" placeholder="Do you have other pets at home? Any questions for our team?"></textarea>
+                    </fieldset>
+
+                    <button type="button" onclick="submitForm()">Schedule My Appointment</button>
+                </form>
+            </div>
+
+            <div class="contact-info">
+                <h2 class="title">Visit the Shelter</h2>
+
+                <div class="info-card">
+                    <div>
+                        <h4>Address</h4>
+                        <p>7667 Companion Way<br>Miami, FL 33101</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div>
+                        <h4>Phone Number</h4>
+                        <p>(786) 123-4567</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div>
+                        <h4>Email</h4>
+                        <a href="mailto:hello@petcomhome.org">hello@petcomhome.org</a>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div>
+                        <h4>Office Hours</h4>
+                        <table class="hours-table">
+                            <tr><td>Monday to Friday</td><td>10:00 AM to 6:00 PM</td></tr>
+                            <tr><td>Saturday</td><td>9:00 AM to 5:00 PM</td></tr>
+                            <tr><td>Sunday</td><td>11:00 AM to 4:00 PM</td></tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+        function submitForm() {
+            const firstName = document.getElementById('firstName').value.trim();
+            const lastName = document.getElementById('lastName').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const petName = document.getElementById('petName').value.trim();
+            const petType = document.getElementById('petType').value;
+            const apptDate = document.getElementById('apptDate').value;
+
+            if (!firstName || !lastName || !email || !petName || !petType || !apptDate) {
+                alert('Please fill in all required fields');
+                return;
+            }
+
+            window.location.href = "confirmation.html";
+        }
+    </script>
+
+    <footer>
+        <p>PetComHome &copy; 2026</p>
+        <p>Questions? <a href="mailto:hello@petcomhome.org">hello@petcomhome.org</a></p>
+    </footer>
+</body>
+</html>

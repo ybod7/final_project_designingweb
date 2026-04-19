@@ -1,0 +1,108 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+	<link rel ="stylesheet" href="../styles/home.css"/>
+	<link rel ="stylesheet" href="../styles/menu.css"/>
+	<link rel ="stylesheet" href="../styles/pages.css"/>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+	</head>
+<!--
+Name: Yoselyn Bodes
+Date: 04/19/2026
+Description: HTML for the about us page. It includes a short description of the story behind PetComHome as well as
+information of the primary caretakers.
+
+-->
+<body>
+	<header> 
+		<img src="../images/brandlogo.png" alt="picture of dog and cat in heart" height="100">
+		<h1> Find Your Perfect Companion! </h1>
+		
+	</header>
+ <nav class="navbar">
+    <input type="checkbox" id="menutoggle">
+    <label for="menutoggle" class="menubutton">☰</label>
+    <ul class="menu"> 
+        <li><a href="../index.html">Home</a></li>
+
+        <li class="has-submenu">
+
+            <input type="checkbox" id="submenu-toggle">
+            <a href="../browse_pets/browse.html" >Meet Pets</a>
+            <label for="submenu-toggle" class="arrow"></label>
+
+            <ul class="submenu">
+                <li><a href="../browse_pets/our_pets/dogs.html">Dogs</a></li>
+                <li><a href="../browse_pets/our_pets/cats.html">Cats</a></li>
+                <li><a href="../browse_pets/our_pets/birds.html">Birds</a></li>
+                <li><a href="../browse_pets/our_pets/reptiles.html">Reptiles</a></li>
+            </ul>
+        </li>		
+
+        <li><a href="../how_it_works/hiw.html">How it Works</a></li>
+        <li><a href="../about_us/aboutus.html" class="current">About Us</a></li>
+        <li><a href="../contact_us/contactus.html">Contact Us</a></li>
+    </ul>
+</nav>
+	
+	<section >
+		<h1 id = "title-story">Our Story</h1>
+		<div class = "our-storydesc"> 
+			<p>PetComHome was founded with a simple belief: every pet deserves a forever home, and every family deserves the perfect companion. 
+				Our dedicated team works every day to care for animals and make the adoption process as joyful as possible! </p>
+		</div>
+		<h2 class ="title"> Meet the Dedicated Team</h2>
+		<div class = "our-team"> 
+			
+			<div class = "team-img">
+				<img src = "../images/our_employees/employee1.jpg">
+				<div class = "team-info"> 
+					<h3> Lorraine Shepherd</h3>
+					<p>	Lorraine has been a dedicated team member for the past 6 years, bringing warmth and expertise to every family she works with. 
+						In that time, she has helped connect thousands of families with their perfect companions. She specializes in first-time pet owner guidance, 
+						walking new adopters through what to expect, how to prepare their home, and how to build a lasting bond with their new pet from day one. </p>
+				</div>
+
+			</div> 
+			<div class = "team-img">
+				<img src = "../images/our_employees/employee2.jpg">
+				<div class = "team-info"> 
+					<h3> Margaret Hunter</h3>
+					<p>	Margaret has been a cornerstone of the PetComHome team since the very beginning, bringing a calm and compassionate presence to 
+						every interaction. Over the years, she has played a key role in rehoming hundreds of animals that were once considered difficult to place. 
+						She specializes in senior and special-needs pet adoptions, helping families understand the unique joys and responsibilities of welcoming an 
+						older or medically complex animal into their home. </p>
+				</div>
+
+			</div>
+			<div class = "team-img">
+				<img src = "../images/our_employees/employee3.jpg">
+				<div class = "team-info"> 
+					<h3> Joanne Wolfe</h3>
+					<p>	Joanne Wolfe is the founder of PetComHome and the driving force behind everything this organization stands for. 
+						With a lifelong passion for animals of all kinds, Joanne built PetComHome from the ground up with one mission in mind: 
+						ensuring every pet finds a place to call home. Unlike many specialists, Joanne works across all species, 
+						bringing deep knowledge and hands-on experience with dogs, cats, birds, and reptiles alike. </p>
+				</div>
+
+			</div>
+
+
+
+
+		</div>
+		</section>
+	
+
+	
+    </body>
+	<footer>
+		<p>PetComHome &copy; 2026</p>
+        <p>Questions? <a href="mailto:hello@petcomhome.org">hello@petcomhome.org</a></p>
+
+	</footer>
+</html>

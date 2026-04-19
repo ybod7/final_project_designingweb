@@ -1,0 +1,193 @@
+/*Yoselyn Bodes
+Date: April 19 2-26
+CSS FOR THE HOME PAGE
+
+*/
+/*small devices*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    background-color: antiquewhite;
+}
+
+body {
+    font-family: sans-serif;
+    font-size: calc(90% + 0.3vw);
+    background-color: white;
+    border: 0.15em solid rgb(239, 188, 188);
+    max-width: 1100px;
+    margin: 20px auto;
+   
+}
+
+main {
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+}
+
+.featured {
+    display: flex;
+    flex-direction: column;     
+    align-items: center;
+    gap: 1.5em;
+    padding: 1em 0;
+}
+
+.pet-features {
+    width: 100%;
+    max-width: 260px;           
+    text-align: center;
+}
+
+.pet-features img {
+    width: 100%;
+    height: 150px;          
+    border-radius: 10px;
+    margin-top: 15px;
+    object-fit: cover;
+}
+
+.pet-features h3 {
+    margin-top: 8px;
+}
+
+.featured-content h2 {
+    color: whitesmoke;
+    background-color: lightcoral;
+    padding: 0.4em;
+    text-align: center;
+}
+
+.featured-content a {
+    display: block;
+    margin-bottom: 40px;
+    color: rgb(215, 81, 128);
+    text-decoration: none;
+    text-align: center;
+}
+
+a:hover {
+    color: rgb(225, 143, 49);
+}
+
+.mission-statement h2 {
+    color: whitesmoke;
+    background-color: lightcoral;
+    padding: 0.4em;
+    text-align: center;
+}
+
+.mission-statement p {
+    padding: 20px;
+}
+
+.mission-statement strong {
+    color: rgb(225, 143, 49);
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    background-image: linear-gradient(5deg,  whitesmoke 25%, lightcoral 75%, rgb(225, 143, 49) 100% );
+}
+
+header img {
+    width: 15%;
+    min-width: 50px;
+    max-width: 80px;
+    height: auto;
+}
+
+header h1 {
+    flex: 1;
+    margin: 0;
+    font-size: 1.6em;
+    color: rgb(117, 7, 117);
+    text-align: center;
+}
+
+h1, h2, h3, a {
+    font-family: "Merriweather", serif;
+}
+
+h2, h3 {
+    margin: 0;
+}
+
+p {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    line-height: 1.4;
+}
+
+footer {
+    font-size: 12px;
+    border-top: 1px solid rgb(225, 20, 20);
+    padding: 0.8em;
+    text-align: center;
+}
+
+footer a {
+    color: rgb(176, 97, 176);
+    text-decoration: none;
+}
+.video-of-week {
+    text-align: center;
+    margin: 2em 0;
+    padding: 1.5em;
+    background-color: #fff4e6;
+    border-radius: 10px;
+}
+
+.video-of-week h2 {
+    color: #d2691e;
+    margin-bottom: 0.5em;
+}
+
+.video-of-week video {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+    margin-top: 1em;
+    max-height: 300px;
+}
+
+@media only screen and (min-width: 800px){
+
+    main {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+    .featured {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2em;
+        padding: 30px;
+    }
+    body{
+         padding: 1rem;
+    }
+
+    .pet-features {
+        flex: 1 1 160px;
+        max-width: 200px;
+    }
+
+    .pet-features img {
+        height: 150px;
+    }
+
+    h2 {
+        text-align: center;
+    }
+}

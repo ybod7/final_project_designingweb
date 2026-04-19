@@ -1,0 +1,98 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How It Works</title>
+	<link rel ="stylesheet" href="../styles/home.css"/>
+	<link rel ="stylesheet" href="../styles/menu.css"/>
+	<link rel ="stylesheet" href="../styles/pages.css"/>
+	<link rel ="stylesheet" href="../styles/pages.css"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+</head>
+<!--
+Name: Yoselyn Bodes
+Date: 04/19/2026
+Description: HTML for the how it works  pages. This page describes steps in the adoption process using an ordered list
+-->
+<body>
+	<header> 
+		<img src="../images/brandlogo.png" alt="picture of dog and cat in heart" height="100">
+		<h1> Find Your Perfect Companion! </h1>
+		
+	</header>
+ <nav class="navbar">
+    <input type="checkbox" id="menutoggle">
+    <label for="menutoggle" class="menubutton">☰</label>
+    <ul class="menu"> 
+        <li><a href="../index.html">Home</a></li>
+
+        <li class="has-submenu">
+
+            <input type="checkbox" id="submenu-toggle">
+            <a href="../browse_pets/browse.html" >Meet Pets</a>
+            <label for="submenu-toggle" class="arrow"></label>
+
+            <ul class="submenu">
+                <li><a href="../browse_pets/our_pets/dogs.html">Dogs</a></li>
+                <li><a href="../browse_pets/our_pets/cats.html">Cats</a></li>
+                <li><a href="../browse_pets/our_pets/birds.html">Birds</a></li>
+                <li><a href="../browse_pets/our_pets/reptiles.html">Reptiles</a></li>
+            </ul>
+        </li>		
+
+        <li><a href="../how_it_works/hiw.html" class="current">How it Works</a></li>
+        <li><a href="../about_us/aboutus.html" >About Us</a></li>
+        <li><a href="../contact_us/contactus.html" >Contact Us</a></li>
+    </ul>
+</nav>
+       <section>
+    <h1 class="title">How It Works</h1>
+
+    <ol class="steps-list">
+
+        <li>
+            <h3>Browse Our Pets</h3>
+            <p>Start by exploring our <a href = "../browse_pets/browse.html">Meet Pets</a> page. 
+				Filter by dogs, cats, birds, or reptiles and read through each pet's profile!</p>
+        </li>
+
+        <li>
+            <h3>Schedule a Meet & Greet</h3>
+            <p>Found a pet you're interested in? Head over to our <a href="../contact_us/contactus.html"> Contact Us</a> page and fill out the appointment form. 
+				Select the pet you'd like to meet and we'll confirm your visit.</p>
+        </li>
+
+        <li>
+            <h3>Meet Your Potential Pet</h3>
+            <p>Visit us at the shelter for your scheduled meet and greet. 
+				Spend one-on-one time with the pet, ask our staff any questions, and see if it's the right fit for both of you.</p>
+        </li>
+
+        <li>
+            <h3>Complete the Application</h3>
+            <p>Ready to move forward? Our staff will walk you through a short adoption application about your home environment, 
+				lifestyle, and experience with pets.</p>
+        </li>
+
+        <li>
+            <h3>Welcome Them Home!</h3>
+            <p>Once approved, it's time to bring your new companion home! We'll provide care guides, 
+				feeding recommendations, and follow-up support to make the transition smooth.</p>
+        </li>
+
+    </ol>
+</section>
+
+		<aside class="pets-aside">
+        <h3>Fees</h3>
+        <p>Any potential adoption fees can be discussed in person or through call!</p>
+    </aside>
+
+    </body>
+	<footer>
+		
+		<p>PetComHome &copy; 2026</p>
+        <p>Questions? <a href="mailto:hello@petcomhome.org">hello@petcomhome.org</a></p>
+	</footer>
+</html>

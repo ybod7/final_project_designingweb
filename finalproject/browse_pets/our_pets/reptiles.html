@@ -1,0 +1,92 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Reptiles</title>
+	<link rel ="stylesheet" href="../../styles/home.css"/>
+	<link rel ="stylesheet" href="../../styles/menu.css"/>
+    <link rel ="stylesheet" href ="../../styles/pages.css"/>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+</head>
+<!--
+Name: Yoselyn Bodes
+Date: 04/19/2026
+Description: HTML for the reptiles selection page. It includes a table introducing the reptiles available at the facility with their descriptions
+-->
+<body>
+	<header> 
+		<img src="../../images/brandlogo.png" alt="picture of dog and cat in heart" height="100">
+		<h1> Find Your Perfect Companion! </h1>
+		
+	</header>
+    <nav class="navbar">
+    <input type="checkbox" id="menutoggle">
+    <label for="menutoggle" class="menubutton">☰</label>
+    <ul class="menu"> 
+        <li><a href="../../index.html">Home</a></li>
+
+        <li class="has-submenu">
+
+            <input type="checkbox" id="submenu-toggle">
+            <a href="../browse.html" class="current">Meet Pets</a>
+            <label for="submenu-toggle" class="arrow"></label>
+
+            <ul class="submenu">
+                <li><a href="./dogs.html">Dogs</a></li>
+                <li><a href="./cats.html">Cats</a></li>
+                <li><a href="./birds.html">Birds</a></li>
+                <li><a href="./reptiles.html">Reptiles</a></li>
+            </ul>
+        </li>		
+
+        <li><a href="../../how_it_works/hiw.html">How it Works</a></li>
+        <li><a href="../../about_us/aboutus.html" >About Us</a></li>
+        <li><a href="../../contact_us/contactus.html">Contact Us</a></li>
+    </ul>
+</nav>
+    <h1 class ="title">MEET OUR REPTILES</h1>
+ <div class="page-layout">
+  
+
+
+        <main class="pet-content">
+            <table class="pet-table">
+                <tr> 
+                    <td><img src="../../images/our_reptiles/reptile1.jpg" alt="Reptile 1 - Name Juan"></td>
+                    <td>
+                        <h3>Juan</h3>
+                        <p>Juan is a majestic and calm 2-year-old Bearded Dragon who carries himself with confidence. He is well-handed, docile, and loves basking under the heat after a good meal! He would be a wonderful companion for a reptile enthuiast.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td><img src="../../images/our_reptiles/reptile2.jpg" alt="Reptile 2 - Name Brian"></td>
+                    <td>
+                        <h3>Connor</h3>
+                        <p>Connor is a stunning 2-year-old Agama lizard whose vivid blue and orange coloring makes him one of a kind. He is alert, active, and full of personality!</p>
+                    </td>
+                </tr>
+                
+            
+                
+            </table>
+        </main>
+
+    </div>
+    
+     <aside class="pets-aside">
+        <h3>We Care</h3>
+        <p>Every pet in our care is loved, healthy, and ready for their forever home</p>
+    </aside>
+
+
+
+</body>
+
+<footer>
+    <p>PetComHome &copy; 2026</p>
+        <p>Questions? <a href="mailto:hello@petcomhome.org">hello@petcomhome.org</a></p>
+</footer>
+
+</html>

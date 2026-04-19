@@ -1,0 +1,63 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmation!</title>
+	<link rel ="stylesheet" href="../styles/home.css"/>
+	<link rel ="stylesheet" href="../styles/menu.css"/>
+	<link rel ="stylesheet" href="../styles/pages.css"/>
+	<link rel ="stylesheet" href="../styles/pages.css"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+</head>
+<!--
+Name: Yoselyn Bodes
+Date: 04/19/2026
+Description: HTML for the confirmation page after setting an appointment
+-->
+<body>
+	<header> 
+		<img src="../images/brandlogo.png" alt="picture of dog and cat in heart" height="100">
+		<h1> Find Your Perfect Companion! </h1>
+		
+	</header>
+  <nav class="navbar">
+    <input type="checkbox" id="menutoggle">
+    <label for="menutoggle" class="menubutton">☰</label>
+    <ul class="menu"> 
+        <li><a href="../index.html">Home</a></li>
+
+        <li class="has-submenu">
+
+            <input type="checkbox" id="submenu-toggle">
+            <a href="../browse_pets/browse.html" >Meet Pets</a>
+            <label for="submenu-toggle" class="arrow"></label>
+
+            <ul class="submenu">
+                <li><a href="../browse_pets/our_pets/dogs.html">Dogs</a></li>
+                <li><a href="../browse_pets/our_pets/cats.html">Cats</a></li>
+                <li><a href="../browse_pets/our_pets/birds.html">Birds</a></li>
+                <li><a href="../browse_pets/our_pets/reptiles.html">Reptiles</a></li>
+            </ul>
+        </li>		
+
+        <li><a href="../how_it_works/hiw.html">How it Works</a></li>
+        <li><a href="../about_us/aboutus.html" >About Us</a></li>
+        <li><a href="../contact_us/contactus.html" class="current">Contact Us</a></li>
+    </ul>
+</nav>
+   <h1 class="title">Appointment Confirmed!</h1>
+    <p id="confirm-message">Your appointment has been confirmed. Please wait for our call!</p>
+    <p class="confirm-sub">We look forward to meeting you and introducing you to your potential new companion. 
+                Our team will be in touch shortly to confirm all the details of your visit.</p>
+    
+
+</body>
+
+
+	<footer>
+		<p>PetComHome &copy; 2026</p>
+        <p>Questions? <a href="mailto:hello@petcomhome.org">hello@petcomhome.org</a></p>
+
+	</footer>
+</html>

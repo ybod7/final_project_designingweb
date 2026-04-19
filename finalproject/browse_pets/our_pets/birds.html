@@ -1,0 +1,96 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Birds</title>
+	<link rel ="stylesheet" href="../../styles/home.css"/>
+	<link rel ="stylesheet" href="../../styles/menu.css"/>
+    <link rel ="stylesheet" href ="../../styles/pages.css"/>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+</head>
+<!--
+Name: Yoselyn Bodes
+Date: 04/19/2026
+Description: HTML for the bird selection page. It includes a table introducing the birds available at the facility with their descriptions
+-->
+<body>
+	<header> 
+		<img src="../../images/brandlogo.png" alt="picture of dog and cat in heart" height="100">
+		<h1> Find Your Perfect Companion! </h1>
+		
+	</header>
+    <nav class="navbar">
+    <input type="checkbox" id="menutoggle">
+    <label for="menutoggle" class="menubutton">☰</label>
+    <ul class="menu"> 
+        <li><a href="../../index.html">Home</a></li>
+
+        <li class="has-submenu">
+
+            <input type="checkbox" id="submenu-toggle">
+            <a href="../browse.html" class="current">Meet Pets</a>
+            <label for="submenu-toggle" class="arrow"></label>
+
+            <ul class="submenu">
+                <li><a href="./dogs.html">Dogs</a></li>
+                <li><a href="./cats.html">Cats</a></li>
+                <li><a href="./birds.html">Birds</a></li>
+                <li><a href="./reptiles.html">Reptiles</a></li>
+            </ul>
+        </li>		
+
+        <li><a href="../../how_it_works/hiw.html">How it Works</a></li>
+        <li><a href="../../about_us/aboutus.html" >About Us</a></li>
+        <li><a href="../../contact_us/contactus.html">Contact Us</a></li>
+    </ul>
+</nav>
+	
+    <h1 class ="title">MEET OUR BIRDS</h1>
+ <div class="page-layout">
+  
+
+        <main class="pet-content">
+            <table class="pet-table">
+                <tr> 
+                    <td><img src="../../images/our_birds/bird1.jpg" alt="Bird 1 - Name Penny"></td>
+                    <td>
+                        <h3>Penny</h3>
+                        <p>Penny is a beautiful and elegant 4-year-old who loves to whistle soft melodies and sit on her favorite perch watching the world around her!</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td><img src="../../images/our_birds/bird2.jpg" alt="Bird 2 - Name Johnny"></td>
+                    <td>
+                        <h3>Johnny</h3>
+                        <p>Johnny is a vibrant a bold 3-year-old Sun Conure whose bright and green feathers are as loud as his personality. He is energetic, playful, and loves to be the center of attention!</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td><img src="../../images/our_birds/bird34.jpg" alt="Bird 3 / 4 - Name Millie and Mickie"></td>
+                    <td>
+                        <h3>Millie and Mickie</h3>
+                        <p>Millie and Mickie are an inseparable bonded pair of 2-year-old Lovebirds who bring double the joy wherever they go. These two are affectionate with each other and are curious about the world around them!</p>
+                    </td>
+                </tr>
+            
+                
+            </table>
+        </main>
+
+    </div>
+    
+     <aside class="pets-aside">
+        <h3>We Care</h3>
+        <p>Every pet in our care is loved, healthy, and ready for their forever home</p>
+    </aside>
+
+</body>
+
+<footer>
+   		<p>PetComHome &copy; 2026</p>
+        <p>Questions? <a href="mailto:hello@petcomhome.org">hello@petcomhome.org</a></p>
+</footer>
+
+</html>

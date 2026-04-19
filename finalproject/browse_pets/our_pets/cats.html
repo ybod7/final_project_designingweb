@@ -1,0 +1,103 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Cats</title>
+	<link rel ="stylesheet" href="../../styles/home.css"/>
+	<link rel ="stylesheet" href="../../styles/menu.css"/>
+    <link rel ="stylesheet" href ="../../styles/pages.css"/>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+</head>
+<!--
+Name: Yoselyn Bodes
+Date: 04/19/2026
+Description: HTML for the cat selection page. It includes a table introducing the cats available at the facility with their descriptions
+-->
+<body>
+	<header> 
+		<img src="../../images/brandlogo.png" alt="picture of dog and cat in heart" height="100">
+		<h1> Find Your Perfect Companion! </h1>
+		
+	</header>
+    <nav class="navbar">
+    <input type="checkbox" id="menutoggle">
+    <label for="menutoggle" class="menubutton">☰</label>
+    <ul class="menu"> 
+        <li><a href="../../index.html">Home</a></li>
+
+        <li class="has-submenu">
+
+            <input type="checkbox" id="submenu-toggle">
+            <a href="../browse.html" class="current">Meet Pets</a>
+            <label for="submenu-toggle" class="arrow"></label>
+
+            <ul class="submenu">
+                <li><a href="./dogs.html">Dogs</a></li>
+                <li><a href="./cats.html">Cats</a></li>
+                <li><a href="./birds.html">Birds</a></li>
+                <li><a href="./reptiles.html">Reptiles</a></li>
+            </ul>
+        </li>		
+
+        <li><a href="../../how_it_works/hiw.html">How it Works</a></li>
+        <li><a href="../../about_us/aboutus.html" >About Us</a></li>
+        <li><a href="../../contact_us/contactus.html">Contact Us</a></li>
+    </ul>
+</nav>
+    <h1 class ="title">MEET OUR CATS</h1>
+ <div class="page-layout">
+  
+
+
+        <main class="pet-content">
+            <table class="pet-table">
+                <tr>
+                    <td><img src="../../images/our_cats/cat1.jpeg " alt="Cat 1 - Name Scurro"></td>
+                    <td>
+                        <h3>Scurro</h3>
+                        <p>Scurro is a sleek and mysterious 3-year-old black cat with a calm and observant nature. He may take a little time to warm up, but once he gets to trust you, he is the most loyal and affectionate!</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td><img src="../../images/our_cats/cat2.jpeg " alt="Cat 2 - Name Floris"></td>
+                    <td>
+                        <h3>Floris</h3>
+                        <p>Floris is a playful 2-year-old tabby who loves making people happy. She loves playing dress-up! She is curious, social, and always up for an adventure. </p>
+                    </td>
+                </tr>
+                <tr>
+                    <td><img src="../../images/our_cats/cat3.png " alt="Cat 3 - Name Mary"></td>
+                    <td>
+                        <h3>Mary</h3>
+                        <p>Mary is a gentle 4-year-old tabby who is looking for a calm and loving home. She enjoys a quiet evening, slow mornings, and sleeping in!</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td><img src="../../images/our_cats/cat4.jpg " alt="Cat 4 - Name Fluffy"></td>
+                    <td>
+                        <h3>Fluffy</h3>
+                        <p>Fluffy is an adorable and soft 3-year-old cat whose name says it all. With a gorgeous, full coat and the most gentle eyes, she is as sweet on the inside as on the outside.</p>
+                    </td>
+                </tr>
+                
+            </table>
+        </main>
+
+    </div>
+    
+     <aside class="pets-aside">
+        <h3>We Care</h3>
+        <p>Every pet in our care is loved, healthy, and ready for their forever home</p>
+    </aside>
+
+
+</body>
+
+<footer>
+    	<p>PetComHome &copy; 2026</p>
+        <p>Questions? <a href="mailto:hello@petcomhome.org">hello@petcomhome.org</a></p>
+</footer>
+
+</html>

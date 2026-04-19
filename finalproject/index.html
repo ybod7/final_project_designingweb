@@ -1,0 +1,103 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adopt a pet</title>
+	<link rel ="stylesheet" href="./styles/home.css"/>
+	<link rel ="stylesheet" href="./styles/menu.css"/>
+	<link rel ="stylesheet" href="../styles/pages.css"/>
+	<link rel ="stylesheet" href="../styles/pages.css"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+</head>
+<!--
+Name: Yoselyn Bodes
+Date: 04/19/2026
+Description: HTML for the home page. INCLUDES FEATURED PETS AND A MISSION STATEMENT
+-->
+<body>
+	<header> 
+		<img src="./images/brandlogo.png" alt="picture of dog and cat in heart" height="100">
+		<h1> Find Your Perfect Companion! </h1>
+		
+	</header>
+ <nav class="navbar">
+    <input type="checkbox" id="menutoggle">
+    <label for="menutoggle" class="menubutton">☰</label>
+    <ul class="menu"> 
+        <li><a href="./index.html" class="current">Home</a></li>
+
+        <li class="has-submenu">
+
+            <input type="checkbox" id="submenu-toggle">
+            <a href="./browse_pets/browse.html" >Meet Pets</a>
+            <label for="submenu-toggle" class="arrow"></label>
+
+            <ul class="submenu">
+                <li><a href="./browse_pets/our_pets/dogs.html">Dogs</a></li>
+                <li><a href="./browse_pets/our_pets/cats.html">Cats</a></li>
+                <li><a href="./browse_pets/our_pets/birds.html">Birds</a></li>
+                <li><a href="./browse_pets/our_pets/reptiles.html">Reptiles</a></li>
+            </ul>
+        </li>		
+
+        <li><a href="./how_it_works/hiw.html">How it Works</a></li>
+        <li><a href="./about_us/aboutus.html" >About Us</a></li>
+        <li><a href="./contact_us/contactus.html" >Contact Us</a></li>
+    </ul>
+</nav>
+
+	<section class ="featured-content">
+		<h2> Featured Pets</h2>
+		<div class="featured">
+			<div class="pet-features"> 
+				<img src="./images/our_birds/bird2.jpg" alt="image of a bird - Johnny">
+				<h3> Meet Johnny</h3>
+			</div>
+			<div class="pet-features"> 
+				<img src="./images/our_cats/cat3.png" alt="image of a cat - Mary">
+				<h3> Meet Mary</h3>
+			</div>
+			<div class="pet-features"> 
+				<img src="./images/our_cats/cat4.jpg" alt="image of a cat - Fluffy">
+				<h3> Meet Fluffy</h3>
+			</div>
+			<div class="pet-features"> 
+				<img src="./images/our_dogs/dog3.jpg" alt="image of a dog - Jason">
+				<h3> Meet Jason</h3>
+			</div>
+			<div class="pet-features"> 
+				<img src="./images/our_reptiles/reptile2.jpg" alt="image of a bird - Brian">
+				<h3> Meet Brian</h3>
+			</div>
+		</div>
+		<h5> <a href ="./browse_pets/browse.html">Meet all of our friends!</a> </h5>
+
+
+	</section>
+	<section class="mission-statement">
+		<h2> Our Mission</h2>
+		<p>
+			<strong>At the heart of everything we do, we have one simple belief ~</strong>
+		</p>
+		<p>Every pet deserves a person, and every person deserves a pet. 
+		Our mission is to start that meaningful connection between animals looking for a home and the humans who are ready to open their hearts. 
+		Whether it's a playful pup, a curious cat, or a quiet companion of any kind, we're here to make sure no pet has to wait long to find their perfect best friend!</p>
+
+
+
+	</section>
+	<section class="video-of-week">
+    <h2>Video of the Week!</h2>
+    <p>Watch our former dog, recently adopted Gondle !</p> 
+	<video controls>
+        <source src="./video/week.mp4" type="video/mp4">
+    </video>
+</section>
+    </body>
+	<footer>
+		<p>PetComHome &copy; 2026</p>
+        <p>Questions? <a href="mailto:hello@petcomhome.org">hello@petcomhome.org</a></p>
+		<a href="https://www.flaticon.com/free-icons/pet-care" title="pet care icons">Pet care icons created by photo3idea_studio - Flaticon</a>
+	</footer>
+</html>
